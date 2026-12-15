@@ -14,7 +14,7 @@ from mistralai import agents
 PET_FILE = Path(__file__).parent / "pet.json"
 
 DEFAULT_PET = {
-    "name": "Мурзик",
+    "name": "Leon",
     "hunger": 40,
     "happiness": 70,
     "energy": 80,
