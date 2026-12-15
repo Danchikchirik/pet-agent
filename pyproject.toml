@@ -1,0 +1,8 @@
+[project]
+name = "pet-agent"
+version = "0.1.0"
+description = "Виртуальный питомец-тамагочи на Mistral Agents SDK (учебное демо)"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.1",
+]
